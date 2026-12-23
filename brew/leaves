@@ -1,6 +1,7 @@
 awscli
 bash
 bash-completion@2
+fish
 fzf
 gh
 git
